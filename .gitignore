@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+dist/
+build/
+*.spec
+.env
+cv_text.txt
+vacancy_text.txt
+candidate_profile.txt
